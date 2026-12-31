@@ -1,0 +1,20 @@
+{
+  "files": 1200,
+  "dataset_final_pairs": 300,
+  "source_annotations": 300,
+  "source_masks": 300,
+  "source_original_images": 0,
+  "splits": {
+    "train": 210,
+    "val": 45,
+    "test": 45
+  },
+  "class_ids": {
+    "0": "fond",
+    "1": "plastique",
+    "2": "papier/carton",
+    "3": "verre",
+    "4": "autres (absent)"
+  },
+  "note": "Les JPEG originaux ne figurent pas dans Projet_Dechets.zip ; les 300 JPEG redimensionnés et leurs masques sont complets."
+}
